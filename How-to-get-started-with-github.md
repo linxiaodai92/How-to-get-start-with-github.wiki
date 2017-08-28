@@ -1,4 +1,5 @@
 First log into your account in https://github.com
+
 1.set up:
 $git config --global user.name "Your Name Here"
 $git config --global user.email "your_email@youremail.com"
@@ -10,6 +11,7 @@ $git init
 $git commit -m "first commit"
 $git remote add origin https://github.com/linxiaodai92/How-to-get-start-with-github.git(new repository you created in github website)
 $git push -u origin master
+
 
 when you type push command, it will ask to to enter username and password for github
 issue: if push doesn't work 
