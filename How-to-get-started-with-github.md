@@ -29,5 +29,6 @@ git remote add origin https://github.com/linxiaodai92/How-to-get-start-with-gith
 git push -u origin master
 
 how to avoid to enter username and pwssd everytime:
-
+follow pages here:
+https://help.github.com/articles/checking-for-existing-ssh-keys/
 
