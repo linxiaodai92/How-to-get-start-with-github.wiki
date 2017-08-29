@@ -32,3 +32,5 @@ how to avoid to enter username and pwssd everytime:
 follow pages here:
 https://help.github.com/articles/checking-for-existing-ssh-keys/
 
+https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+
