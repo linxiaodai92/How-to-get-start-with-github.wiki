@@ -34,3 +34,7 @@ https://help.github.com/articles/checking-for-existing-ssh-keys/
 
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 
+3. rebase 
+To squash four commits into one, do the following:
+
+$ git rebase -i HEAD~4
