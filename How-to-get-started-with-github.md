@@ -44,6 +44,7 @@ $ git rebase -i HEAD~4
 
 git remote add github git://github.com/jdoe/coolapp.git
 git fetch github
+
 5. List all remote branches:
 
 git branch -r
