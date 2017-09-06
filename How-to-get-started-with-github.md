@@ -51,21 +51,29 @@ git branch -r
   github/master
   github/next
   github/pu
+
 6.Create a new local branch (test) from a github's remote branch (pu):
 
 git branch test github/pu
 git checkout test
+
+
 7. Merge changes from github's remote branch (pu) with local branch (test):
 
 git fetch github
 git checkout test
 git merge github/pu
+
+
 8.Update github's remote branch (pu) from a local branch (test):
 
 git push github test:pu
+
+
 9. Creating a new branch on a remote uses the same syntax as updating a remote branch. For example, create new remote branch (beta) on github from local branch (test):
 
 git push github test:beta
+
 10.Delete remote branch (pu) from github:
 
 git push github :pu
